@@ -1,0 +1,4 @@
+ultralytics == 8.4.184
+roboflow == 1.7.2
+opencv-python == 5.0.0.93
+depthai == 3.10.0
