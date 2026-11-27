@@ -15,3 +15,10 @@ This project surges as an alternative to regular RGB-based model training, intro
 ├── RG-Depth_yolo26m.pt        # Trained YOLO26 medium-sized model with RG-Depth dataset
 ├── requirements.txt           # Python dependencies
 ```
+
+## Installation
+### Clone repository
+```
+git clone https://github.com/PatricioLugo/RG-Depth-Tomato-Detection.git
+cd RG-Depth-Tomato-Detection
+```
