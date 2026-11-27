@@ -22,3 +22,10 @@ This project surges as an alternative to regular RGB-based model training, intro
 git clone https://github.com/PatricioLugo/RG-Depth-Tomato-Detection.git
 cd RG-Depth-Tomato-Detection
 ```
+### Create virtual environment and add dependencies
+```
+python -m venv venv
+venv\Scripts\activate
+
+pip install -r requirements.txt
+```
