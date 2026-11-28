@@ -79,5 +79,7 @@ The model in this repository is a YOLO26 medium-sized detector, fine-tuned to de
 Alternatively, identically structured datasets are available for depth-masked images, RGB images, and RG-Depth images:
 
 Masked: https://huggingface.co/datasets/plugo/Tomato-Detection-Depth-Masked
+
 RGB: https://huggingface.co/datasets/plugo/Tomato-Detection-RGB
+
 RG-Depth: https://huggingface.co/datasets/plugo/Tomato-Detection-RG-Depth
