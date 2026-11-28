@@ -70,3 +70,7 @@ python rgb_mask.py
 ```
 
 After labeling, use the `Reconstruction.ipynb` notebook to create a non-masked dataset of RGB frames. After creating the RGB dataset, use the `rgbd_test.py` script to convert the images into a RG-Depth format.
+
+## Model
+
+The model in this repository is a YOLO26 medium-sized detector, fine-tuned to detect tomatoes in greenhouses; `RG-Depth_yolo26m.pt" was trained with RG-Depth images.
