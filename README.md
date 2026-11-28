@@ -29,3 +29,44 @@ venv\Scripts\activate
 
 pip install -r requirements.txt
 ```
+
+---
+
+## Usage
+
+### Train a model
+To train a YOLO model, use the notebook provided:
+```
+Train_yolo26.ipynb
+```
+**Note:** To run the notebook one must get a RoboFlow API key, as to retrieve the constructed dataset.
+
+### Record new data
+To record new data, simply run the `rgbd_recording.py` script. Make sure that the computer that the script runs on is connected to the Oak-D Pro camera via usb:
+```
+python rgbd_recording.py
+```
+This will capture RGB and depth frames, as well as create a metadata csv file to ensure proper execution.
+When the desired recording is done, pess `ctrl+c` to terminate the program.
+This will create files with the following structure:
+```
+├── row*/
+│   ├── rgb               # rgb frames folder
+│   │   ├── rgb_000000.jpg
+│   │   ├── rgb_000001.jpg
+│   │   ├── ...
+│   ├── depth             # depth frames folder
+│   │   ├── depth_000000.png
+│   │   ├── depth_000001.png
+│   │   ├── ...
+│   ├── timestamps.csv    # Metadata file  
+```
+**Note:** If you intend to capture several rows or make different recordings, make sure to name the rgb and depth files differently, as to avoid duplicates.
+
+### Label new data
+To ensure proper labeling and avoid mistakes, it is recommended to apply depth thresholding to the captured images. To do this, run `rgb_mask.py`:
+```
+python rgb_mask.py
+```
+
+After labeling, use the `Reconstruction.ipynb` notebook to create a non-masked dataset of RGB frames. After creating the RGB dataset, use the `rgbd_test.py` script to convert the images into a RG-Depth format.
