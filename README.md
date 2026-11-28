@@ -74,3 +74,10 @@ After labeling, use the `Reconstruction.ipynb` notebook to create a non-masked d
 ## Model
 
 The model in this repository is a YOLO26 medium-sized detector, fine-tuned to detect tomatoes in greenhouses; `RG-Depth_yolo26m.pt" was trained with RG-Depth images.
+
+## Datasets
+Alternatively, identically structured datasets are available for depth-masked images, RGB images, and RG-Depth images:
+
+Masked: https://huggingface.co/datasets/plugo/Tomato-Detection-Depth-Masked
+RGB: https://huggingface.co/datasets/plugo/Tomato-Detection-RGB
+RG-Depth: https://huggingface.co/datasets/plugo/Tomato-Detection-RG-Depth
