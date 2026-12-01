@@ -83,3 +83,5 @@ Masked: https://huggingface.co/datasets/plugo/Tomato-Detection-Depth-Masked
 RGB: https://huggingface.co/datasets/plugo/Tomato-Detection-RGB
 
 RG-Depth: https://huggingface.co/datasets/plugo/Tomato-Detection-RG-Depth
+
+**Note:** While the datasets were uploaded to the HuggingFace platform, the labeling was performed in RoboFlow, therefore the original depth-masked dataset is available at https://universe.roboflow.com/enrico-mendez-research-s9yeb/tomato-detection-bilho (Both the Roboflow and HuggingFace datasets are identical, this was done for practical purposes)
